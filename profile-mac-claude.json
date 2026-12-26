@@ -1,0 +1,94 @@
+{
+ "name": "AKS068 mac + Claude",
+ "firmware": "AJAZZ stock firmware, VIA v9 emulation, 0x320F:0x5055",
+ "writes": [
+  {
+   "layer": 0,
+   "row": 3,
+   "col": 13,
+   "code": "0x0228",
+   "was": "0x0028",
+   "note": "Shift+Enter (line break)"
+  },
+  {
+   "layer": 0,
+   "row": 3,
+   "col": 14,
+   "code": "0x006d",
+   "was": "0x004b",
+   "note": "F18 (Claude Quick Write hold key)"
+  },
+  {
+   "layer": 0,
+   "row": 3,
+   "col": 15,
+   "code": "0x0028",
+   "was": "0x004e",
+   "note": "Enter (send)"
+  },
+  {
+   "layer": 0,
+   "row": 5,
+   "col": 1,
+   "code": "0x00e2",
+   "was": "0x00e3",
+   "note": "Left Option"
+  },
+  {
+   "layer": 0,
+   "row": 5,
+   "col": 2,
+   "code": "0x00e3",
+   "was": "0x00e2",
+   "note": "Left Cmd"
+  },
+  {
+   "layer": 0,
+   "row": 5,
+   "col": 9,
+   "code": "0x00e7",
+   "was": "0x00e6",
+   "note": "Right Cmd"
+  },
+  {
+   "layer": 0,
+   "row": 5,
+   "col": 11,
+   "code": "0x00e6",
+   "was": "0x0065",
+   "note": "Right Option (unused slot)"
+  },
+  {
+   "layer": 0,
+   "row": 7,
+   "col": 0,
+   "code": "0x00f9",
+   "was": "0x00aa",
+   "note": "Knob left: scroll up"
+  },
+  {
+   "layer": 0,
+   "row": 7,
+   "col": 1,
+   "code": "0x00fa",
+   "was": "0x00a9",
+   "note": "Knob right: scroll down"
+  },
+  {
+   "layer": 1,
+   "row": 1,
+   "col": 13,
+   "code": "0x004c",
+   "was": "0x5f8f",
+   "note": "Forward Delete"
+  },
+  {
+   "layer": 1,
+   "row": 5,
+   "col": 9,
+   "code": "0x00e7",
+   "was": "0x00e6",
+   "note": "Right Cmd"
+  }
+ ]
+}
